@@ -1,4 +1,4 @@
-module github.com/huandu/go-sqlbuilder
+module github.com/hanzo-ds/sqlbuilder
 
 go 1.18
 
