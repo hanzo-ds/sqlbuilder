@@ -86,16 +86,16 @@ type SelectBuilder struct {
 	cteBuilderVar string
 	cteBuilder    *CTEBuilder
 
-	distinct    bool
-	tables      []string
-	selectCols  []string
-	joinOptions []JoinOption
-	joinTables  []string
-	joinExprs   [][]string
-	havingExprs []string
-	groupByCols []string
-	orderByCols []string
-	order       string
+	distinct      bool
+	tables        []string
+	selectCols    []string
+	joinOptions   []JoinOption
+	joinTables    []string
+	joinExprs     [][]string
+	havingExprs   []string
+	groupByCols   []string
+	orderByCols   []string
+	order         string
 	limitVar      string
 	offsetVar     string
 	forWhat       string

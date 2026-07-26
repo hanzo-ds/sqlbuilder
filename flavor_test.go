@@ -19,7 +19,7 @@ func TestFlavor(t *testing.T) {
 		SQLite:     "SQLite",
 		SQLServer:  "SQLServer",
 		CQL:        "CQL",
-		Datastore: "Datastore",
+		Datastore:  "Datastore",
 		Oracle:     "Oracle",
 		Informix:   "Informix",
 		Doris:      "Doris",

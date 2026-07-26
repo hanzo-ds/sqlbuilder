@@ -132,7 +132,7 @@ func ExampleInsertBuilder_insertIgnore_sqlite() {
 	// [1 Huan Du 1 2 Charmy Liu 1 1234567890]
 }
 
-func ExampleInsertBuilder_insertIgnore_clickhouse() {
+func ExampleInsertBuilder_insertIgnore_datastore() {
 	ib := Datastore.NewInsertBuilder()
 	ib.InsertIgnoreInto("demo.user")
 	ib.Cols("id", "name", "status", "created_at")
@@ -301,8 +301,8 @@ func TestInsertBuilderGetFlavor(t *testing.T) {
 	flavor := ib.Flavor()
 	a.Equal(PostgreSQL, flavor)
 
-	ibClick := Datastore.NewInsertBuilder()
-	flavor = ibClick.Flavor()
+	ibDatastore := Datastore.NewInsertBuilder()
+	flavor = ibDatastore.Flavor()
 	a.Equal(Datastore, flavor)
 }
 

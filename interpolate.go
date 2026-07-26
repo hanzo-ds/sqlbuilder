@@ -391,7 +391,7 @@ func cqlInterpolate(query string, args ...interface{}) (string, error) {
 	return mysqlLikeInterpolate(CQL, query, args...)
 }
 
-func clickhouseInterpolate(query string, args ...interface{}) (string, error) {
+func datastoreInterpolate(query string, args ...interface{}) (string, error) {
 	return mysqlLikeInterpolate(Datastore, query, args...)
 }
 

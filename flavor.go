@@ -90,7 +90,7 @@ func (f Flavor) Interpolate(sql string, args []interface{}) (string, error) {
 	case CQL:
 		return cqlInterpolate(sql, args...)
 	case Datastore:
-		return clickhouseInterpolate(sql, args...)
+		return datastoreInterpolate(sql, args...)
 	case Presto:
 		return prestoInterpolate(sql, args...)
 	case Oracle:
